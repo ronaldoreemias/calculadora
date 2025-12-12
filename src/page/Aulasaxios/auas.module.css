@@ -1,0 +1,182 @@
+/* aqui começa a Poha do grid principal */
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "menu content"
+    "footeraxios footeraxios";
+  grid-template-columns: 1fr 3fr;
+  gap: 3px;
+  padding: 5px;
+  min-height: 200px;
+}
+.container > div {
+  background-color: white;
+  padding: 10px;
+}
+.container .header {
+  grid-area: header;
+  background-image: url("/src/assets/curso.png");
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+
+}
+.container .menu {
+  grid-area: menu;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+}
+.container .content {
+  grid-area: content;
+  display: flex;
+  flex-direction: column;
+}
+.container .footeraxios {
+  grid-area: footeraxios;
+  text-align: center;  
+}
+
+/* aqui começa a Poha do grid dos videos animal */
+.containerVideoslinks {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  padding: 10px;
+  width: 100%;
+  gap: 10px;
+}
+
+.containerVideoAula{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.containerVideoslinks div {
+    background-image: url("/src/assets/videotamplayt.png");
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    width: 300px;
+    border: solid 1px black;
+    border-radius: 8px;
+    font-size: 20px;
+    text-align: center;
+    color: black;
+}
+
+.containerVideoslinks div:hover {
+    background-color: rgba(77, 77, 184, 0.589);
+    opacity: 0.3;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.container .menu a{
+    margin-bottom: 10px;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(16, 68, 163);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* aqui começa a Poha do grid dos do footer do grid principal animal */
+.containerFooter {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "menu content";
+  grid-template-columns: 1fr 3fr;
+  gap: 3px;
+  padding: 5px;
+}
+.containerFooter div {
+  background-color: white;
+  padding: 10px;
+}
+.containerFooter div.headerFooter {
+  grid-area: header;
+  text-align: center;
+}
+.containerFooter div.menuFooter {
+  grid-area: menu;
+}
+
+.containerFooter .contentFooter{
+    grid-area: content;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menuFooter img{
+    width: 200px;
+    height: 250px;
+}
+
+.menuFooter img:hover{
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+.containerFooter .contentFooter p {
+    color: #16324f;
+    font-size: 0.98rem;
+    line-height: 1.6;
+    margin: 0;
+    width: 90%;
+    text-align: justify;
+}
+
+/* designer para mobile */
+@media (max-width: 600px) {
+  .container {
+    grid-template-areas:
+      "content"
+      "menu"
+      "footeraxios";
+    grid-template-columns: 1fr;
+  }
+    .containerVideoslinks {
+        grid-template-columns: auto;
+    }
+    
+    .menu {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+    
+
+    .containerVideoslinks div{
+        width: 100%;
+        height: 200px;
+    }
+
+    .containerFooter {
+        display: grid;
+        grid-template-areas:
+            "header"
+            "content";
+        grid-template-columns: auto;
+        gap: 3px;
+        padding: 5px;
+        width: 100%;
+    }
+
+    .containerFooter div.menuFooter {
+        grid-area: menu;
+        display: none;
+    }
+}
+
+

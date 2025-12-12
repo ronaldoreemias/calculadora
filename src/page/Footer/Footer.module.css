@@ -1,0 +1,155 @@
+.footer {
+  width: 100%;
+  background-color: #0f1419;
+  color: #e0e0e0;
+  padding: 2rem 1rem;
+  box-sizing: border-box;
+  border-top: 1px solid #2a2f3a;
+}
+
+.footerContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Seções do Footer */
+.footerSection {
+  display: flex;
+  flex-direction: column;
+}
+
+.footerSection h3 {
+  color: #fff;
+  font-size: 1rem;
+  margin: 0 0 1rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.footerSection p {
+  color: #b0b0b0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin: 0.5rem 0;
+}
+
+.footerSection strong {
+  color: #fff;
+}
+
+/* Lista de Links */
+.footerSection ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footerSection li {
+  margin: 0.5rem 0;
+}
+
+.footerSection a {
+  color: #2979c9;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.footerSection a:hover {
+  color: #63b3f5;
+  text-decoration: underline;
+}
+
+/* Formulário de Contato */
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.contactForm input,
+.contactForm textarea {
+  padding: 0.6rem;
+  background-color: #1a1f2e;
+  border: 1px solid #2a2f3a;
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.9rem;
+  border-radius: 4px;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.contactForm input::placeholder,
+.contactForm textarea::placeholder {
+  color: #707070;
+}
+
+.contactForm input:focus,
+.contactForm textarea:focus {
+  outline: none;
+  border-color: #1e90ff;
+  background-color: #242d3f;
+}
+
+.contactForm button {
+  padding: 0.7rem;
+  background-color: #0080ff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.contactForm button:hover {
+  background-color: #31ff1e;
+  transform: translateY(-2px);
+}
+
+.contactForm button:active {
+  transform: translateY(0);
+}
+
+.successMsg {
+  color: #4caf50 !important;
+  font-size: 0.85rem;
+  text-align: center;
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+/* Footer Bottom */
+.footerBottom {
+  text-align: center;
+  padding-top: 1.5rem;
+  border-top: 1px solid #2a2f3a;
+  color: #808080;
+  font-size: 0.85rem;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .footerContainer {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .footer {
+    padding: 1.5rem 1rem;
+  }
+
+  .footerSection h3 {
+    font-size: 0.9rem;
+  }
+
+  .footerSection p {
+    font-size: 0.85rem;
+  }
+}
